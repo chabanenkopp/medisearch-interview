@@ -18,12 +18,12 @@ Some requirements are:
 
 - The "Try it out" links should be animated to be horizontally scrolling from right to left.
 - The animation should work with any finite number of "Try it out" links.
-- The animation should be circular. That is, once a link scrolls out of view of the left side, it should reappear on the right side at some point.
+- The animation should be circular and infinite. That is, once a link scrolls out of view of the left side, it should reappear on the right side at some point.
 - The animation should be smooth, continuous, and without lags.
 
 2. Scroll (only for mobile):
 
-- The animation should interact naturally with the user's scroll.
+- The animation should interact naturally with the user's scroll in both directions.
 - When the user presses on the try it out links, the animation should stop and the user should be able to scroll the "Try it out" links horizontally.
 - When the user stops scrolling, the animation should resume.
 - The user should be able to click on the "Try it out" links and be redirected to the corresponding page.
