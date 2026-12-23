@@ -1,0 +1,94 @@
+.linkCloud {
+  --link-width: 250px;
+  width: min(100%, calc(2 * var(--link-width)));
+  margin-top: 10vh;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.viewport {
+  margin-top: 14px;
+  overflow: clip;
+}
+
+.track,
+.group {
+  display: flex;
+  width: max-content;
+}
+
+.track {
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  will-change: transform;
+}
+
+.link {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  width: var(--link-width);
+  padding: 6px 16px;
+  min-height: 44px;
+  font-weight: 400;
+  color: var(--button-color-one);
+  overflow-wrap: anywhere;
+  outline-offset: -3px;
+  -webkit-user-drag: none;
+}
+
+.link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(6px + 0.45em);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+@media (hover: hover) {
+  .link:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 700px) {
+  .linkCloud {
+    --link-width: 215px;
+  }
+
+  .link {
+    font-size: 15px;
+  }
+
+  .logo {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .linkCloud {
+    margin-top: 5vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewport {
+    overflow-x: auto;
+  }
+
+  .track {
+    transform: none !important;
+    touch-action: auto;
+  }
+
+  .group[aria-hidden="true"] {
+    display: none;
+  }
+}

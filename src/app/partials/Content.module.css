@@ -57,12 +57,6 @@
   }
 }
 
-@media (max-width: 700px) {
-  .littleLinkLogo {
-    display: none;
-  }
-}
-
 @media (max-width: 500px) {
   .content::before {
     background-image: none;
@@ -83,44 +77,8 @@
 
 }
 
-.floatingLink {
-  background-color: transparent;
-  width: 428px; /* Set a fixed width, ensure the container can accommodate it */
-  max-width: 100%; /* Ensure it does not exceed the width of its container */
-  text-align: center; /* Align the text to the left */
-  display: block; /* Change to block to take up the full available width */
-  margin-left: auto;
-  margin-right: auto;
-  box-sizing: border-box; /* Include padding and border in the width and height */
-  color: var(--button-color-one);
-  transition: transform 0.3s ease-in-out;
-}
-
-.floatingLink:hover {
-  /* scale up the item on hover */
-  transform: scale(1.05);
-}
-
-@media (max-width: 700px) {
-  .floatingLink {
-    max-width: 90vw; /* Adjust width to a percentage of the screen size */
-    border: 0px;
-    font-size: 15px;
-    text-align: center;
-  }
-}
-
-.linkCloudWrapper {
-  font-size: 16px;
-  margin-top: 10vh;
-}
-
 @media (max-width: 600px) {
   .logoWrapper {
     margin-bottom: 8vh;
-  }
-
-  .linkCloudWrapper {
-    margin-top: 5vh;
   }
 }
